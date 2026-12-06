@@ -11,7 +11,7 @@ import Skil from './pages/skill';
 function App() {
   return (
     <div className="App">
-      <Router>
+      <Router basename="/my-portfolio">
         <Header/>
         <Routes>
           <Route exact path='/' element={<Landing/>} />
