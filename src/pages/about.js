@@ -14,7 +14,7 @@ function About(){
                 <p>
                     I am a passionate frontend developer.
                     I enjoy creating modern and responsive
-                    websites using React and JavaScript.
+                    websites using React and JavaScript, Framwork.
                 </p>
 
                 <p>
