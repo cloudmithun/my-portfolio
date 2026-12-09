@@ -16,7 +16,7 @@ function Landing(){
                     <h1>Hello, I'm</h1>
                     <h2>Mithun <span>Sharma</span></h2>
                     <h3>Forntend <span>Developer</span></h3>
-                    <p>I build responsive and user-friendly website using modren frontend technologies</p>
+                    <p>I build responsive and user-friendly website using modren frontend technologies work.</p>
                     <div className="about-know">
                         {/* <button type="button" className="btn-primary">  <FiDownload/>  Download CV</button> */}
                         <a
